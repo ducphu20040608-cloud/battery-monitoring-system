@@ -1,0 +1,10 @@
+firmware_clean/secrets.h
+*.kicad_prl
+*.lck
+*.bak
+.history/
+*-backups/
+build/
+.env
+.DS_Store
+Thumbs.db
