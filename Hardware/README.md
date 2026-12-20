@@ -58,6 +58,23 @@ Theo báo cáo thực nghiệm, nhánh vào dùng hai diode 10A10 nối tiếp. 
 
 ## Mở và kiểm tra thiết kế
 
-Mở `a.kicad_pro` của từng phiên bản hoặc [machmorong.kicad_pro](extension/machmorong.kicad_pro) bằng KiCad 10. Footprint đã được lưu trong PCB. Các mô hình STEP tùy chỉnh trên máy thiết kế chưa được đóng gói, vì vậy ảnh dựng có thể thiếu linh kiện. Ảnh và sơ đồ PDF được xuất từ từng dự án. Khi gia công cần xuất lại Gerber và drill từ đúng phiên bản.
+Mở `a.kicad_pro` của từng phiên bản hoặc [machmorong.kicad_pro](extension/machmorong.kicad_pro) bằng KiCad 10. Footprint đã được lưu trong PCB. Rev 0 vẫn phụ thuộc vào các mô hình tùy chỉnh trên máy thiết kế. Với Rev 1, cài thư viện 3D chuẩn KiCad 10 hoặc mở bản STEP toàn bo bên dưới. Ảnh và sơ đồ PDF được xuất từ từng dự án. Khi gia công cần xuất lại Gerber và drill từ đúng phiên bản.
 
 KiCad DRC trên bản gốc ghi nhận 0 lỗi và 0 pad chưa nối ở cả hai bo chính. Rev 0 có 44 cảnh báo, Rev 1 có 64. Cần rà soát đầu đường hở, lỗ trùng, via chỉ nối một lớp, cấu trúc pad và khác biệt thư viện. Đặc biệt, hãy kiểm tra R7 trước khi cấp nguồn cho Rev 0. Kết quả DRC chưa xác nhận khả năng vận hành.
+
+
+## Mô hình 3D Rev 1
+
+[STEP toàn bo](rev1/Rev1.step) · [Các tệp STEP cục bộ](rev1/models/) · [PCB KiCad](rev1/a.kicad_pcb)
+
+![Góc nhìn nghiêng Rev 1](rev1/assembly.png)
+
+| Vị trí | Mô hình và mức độ khớp |
+|---|---|
+| VIN1, VOUT1 | [AMASS XT60PW-M](https://www.lcsc.com/product-detail/C98732.html), đầu đực nằm ngang. [STEP EasyEDA](https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/d22c67b9ac914fc88e11c9408076081e) xoay Z 90°, dịch (3,60, 7,10, 0) mm trong hệ tọa độ footprint. Khoảng cách hai chân 7,20 mm. |
+| L2 | KiCad L_Chilisin_BMRF00171770, thân 17,15 × 17,15 × 6,8 mm, tâm pad cách 14,70 mm. Dùng để ước lượng không gian của cuộn cảm 33 µH. |
+| R3 | KiCad R_2512_6332Metric, thân danh nghĩa 6,3 × 3,2 mm. Mô phỏng kích thước shunt 7 mΩ. |
+
+L2 và R3 dùng mô hình tương đương theo vỏ. Cần đo chiều cao và kiểm tra khoảng hở trên linh kiện thật trước khi chốt vỏ. Những mô hình đã gán sẵn được giữ theo thiết kế ban đầu, một số đại diện cho linh kiện cùng kiểu vỏ. H1, H2 là lỗ bắt vít và FID1–FID3 là điểm chuẩn quang học nên để trống mô hình. Bản STEP giúp xem cơ khí độc lập với thư viện KiCad.
+
+Khi kiểm tra bản trong kho bằng KiCad 10, DRC ghi nhận 0 lỗi, 0 pad chưa nối và 115 cảnh báo, gồm 71 cảnh báo tra cứu thư viện footprint. Bản Git không dùng đường dẫn thư viện riêng trên máy thiết kế. Việc bổ sung mô hình chỉ thay đổi hiển thị 3D, không chỉnh đường đồng hay pad.

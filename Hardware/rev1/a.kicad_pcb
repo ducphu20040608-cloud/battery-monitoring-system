@@ -84,7 +84,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "${KIPRJMOD}/models/GerberDucPhu")
+			(outputdirectory "gerbers/")
 		)
 	)
 	(footprint "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
@@ -470,16 +470,10 @@
 			(uuid "9e3c5368-09f7-4a6b-996b-6a0aa7fda834")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(model "${KIPRJMOD}/models/XT60PW-M.step"
+			(offset (xyz 3.6 7.1 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 90))
 		)
 	)
 	(footprint "Library:R_0805"
@@ -8950,16 +8944,10 @@
 			(uuid "789fba51-05cf-4fe1-b6ce-6635b0c557d4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
+		(model "${KIPRJMOD}/models/XT60PW-M.step"
+			(offset (xyz 3.6 7.1 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 90))
 		)
 	)
 	(footprint "Diode_SMD:D_SOD-323"
@@ -16973,6 +16961,11 @@
 			(uuid "1592fab3-c811-4d24-ac15-5db320f37a3f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Chilisin_BMRF00171770.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "Library:SW_SPST"
 		(placed yes)
@@ -35597,6 +35590,11 @@
 			(uuid "630cc3e5-0a1a-436c-b945-421b9fb8c068")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_2512_6332Metric.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "Library:R_0805"
 		(layer "F.Cu")

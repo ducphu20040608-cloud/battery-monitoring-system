@@ -28,8 +28,8 @@ Người dùng chọn dòng chuẩn **1,50 A** hoặc dòng nhanh **2,50 A**. Kh
 
 | Thư mục | Nội dung |
 |---|---|
-| [Hardware](Hardware/) | Hai phiên bản KiCad, bo bảo vệ, sơ đồ PDF, kích thước, đường đồng và ảnh thực nghiệm |
+| [Hardware](Hardware/) | [STEP Rev 1](Hardware/rev1/Rev1.step), hai phiên bản KiCad, bo bảo vệ, sơ đồ PDF, kích thước, đường đồng và ảnh thực nghiệm |
 | [firmware_clean](firmware_clean/) | Sketch Arduino cho ESP32, cấu hình mẫu, thuật toán và lệnh Serial |
-| [Software](Software/) | Ba màn hình ứng dụng React Native và bảng ánh xạ 10 kênh Blynk |
+| [Software](Software/) | [Mã nguồn React Native](Software/App_SmartCharger_KLTN/), ba màn hình ứng dụng và bảng ánh xạ 10 kênh Blynk |
 
 > **Phạm vi thử nghiệm** — Các giá trị trên là cấu hình của nguyên mẫu. Trước khi thử với bình thật, cần kiểm tra giới hạn của đúng loại bình, hiệu chuẩn cảm biến, kiểm tra nhiệt và xác nhận mạch bảo vệ độc lập. Xem [các giới hạn đã biết](firmware_clean/README.md#giới-hạn).

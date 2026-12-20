@@ -1,6 +1,6 @@
 # Software · PT Smart Charge
 
-Ứng dụng React Native giao tiếp với Blynk.Cloud qua HTTPS REST API. ESP32 kết nối cùng thiết bị Blynk qua MQTT trên mạng NB-IoT. Thư mục này chứa ảnh thật và tài liệu giao tiếp. Mã nguồn ứng dụng di động chưa có trong bộ tệp dự án.
+Ứng dụng React Native giao tiếp với Blynk.Cloud qua HTTPS REST API. ESP32 kết nối cùng thiết bị Blynk qua MQTT trên mạng NB-IoT. [Mã nguồn Expo và hướng dẫn chạy](App_SmartCharger_KLTN/README.md) sử dụng React Native và TypeScript.
 
 | Giám sát | Biểu đồ & Log |
 |:---:|:---:|
